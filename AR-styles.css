@@ -1,0 +1,172 @@
+
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Jump Menu - Fixed on left side, spans full height */
+#jumpMenu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 15%;
+    height: 100vh;
+    background-color: goldenrod;
+    padding: 30px 20px;
+    z-index: 100;
+}
+
+#jumpMenu h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+#jumpMenu a {
+    display: block;
+    color: blue;
+    text-decoration: underline;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#jumpMenu a:hover {
+    color: darkblue;
+}
+
+/* Main content area - offset by jump menu width */
+main {
+    margin-left: 15%;
+    width: 85%;
+    position: relative;
+}
+
+/* Header - Fixed at top, doesn't scroll */
+header {
+    position: fixed;
+    top: 0;
+    left: 15%;
+    width: 85%;
+    background-color: red;
+    z-index: 50;
+    padding-top: 20px 0;
+}
+
+header > p {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: black;
+    padding: 20px 0;
+}
+
+header nav button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 20px 60px;
+    font-size: 1.3em;
+    cursor: pointer;
+}
+
+header nav button:hover {
+    background-color: darkblue;
+}
+
+/* Main content - add top padding to account for fixed header */
+h1 {
+    text-align: center;
+    font-size: 3em;
+    margin-top: 180px;
+    margin-bottom: 40px;
+}
+
+/* Container for articles - uses flexbox for responsive layout */
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+
+/* Individual articles - fixed width */
+article {
+    width: 300px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border: none;
+    text-align: justify;
+}
+
+article h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+article p {
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+article a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Thank you message - Fixed in bottom right */
+#thanks {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: lightblue;
+    padding: 30px 50px;
+    font-size: 2em;
+    font-weight: bold;
+    border: 2px solid #333;
+    z-index: 200;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+address div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+address span {
+    font-size: 1.1em;
+}
+
+address a {
+    color: lightblue;
+}
